@@ -1,0 +1,17 @@
+{
+  "nextId": 13,
+  "vehicles": [
+    { "id": 1, "brand": "Chery", "model": "Tiggo 7 Pro", "year": 2025, "price": 27500, "specs": { "color": "White", "transmission": "Automatic", "fuelType": "Petrol" }, "status": "Available" },
+    { "id": 2, "brand": "Chery", "model": "Tiggo 8 Pro", "year": 2025, "price": 33900, "specs": { "color": "Black", "transmission": "Automatic", "fuelType": "Petrol" }, "status": "Reserved" },
+    { "id": 3, "brand": "Chery", "model": "Arrizo 6", "year": 2024, "price": 19800, "specs": { "color": "Silver", "transmission": "Manual", "fuelType": "Petrol" }, "status": "Sold" },
+    { "id": 4, "brand": "Chery", "model": "Tiggo 4 Pro", "year": 2024, "price": 21500, "specs": { "color": "Red", "transmission": "Automatic", "fuelType": "Petrol" }, "status": "Available" },
+    { "id": 5, "brand": "OMODA", "model": "C5", "year": 2025, "price": 25900, "specs": { "color": "Blue", "transmission": "Automatic", "fuelType": "Petrol" }, "status": "Available" },
+    { "id": 6, "brand": "OMODA", "model": "5", "year": 2026, "price": 24200, "specs": { "color": "Grey", "transmission": "Automatic", "fuelType": "Petrol" }, "status": "Available" },
+    { "id": 7, "brand": "OMODA", "model": "E5", "year": 2025, "price": 31000, "specs": { "color": "White", "transmission": "Automatic", "fuelType": "Electric" }, "status": "Reserved" },
+    { "id": 8, "brand": "OMODA", "model": "C9", "year": 2026, "price": 44500, "specs": { "color": "Black", "transmission": "Automatic", "fuelType": "Hybrid" }, "status": "Available" },
+    { "id": 9, "brand": "JAECOO", "model": "J7", "year": 2025, "price": 29900, "specs": { "color": "Green", "transmission": "Automatic", "fuelType": "Petrol" }, "status": "Sold" },
+    { "id": 10, "brand": "JAECOO", "model": "J7 PHEV", "year": 2026, "price": 38500, "specs": { "color": "White", "transmission": "Automatic", "fuelType": "Hybrid" }, "status": "Available" },
+    { "id": 11, "brand": "JAECOO", "model": "J8", "year": 2025, "price": 41800, "specs": { "color": "Grey", "transmission": "Automatic", "fuelType": "Diesel" }, "status": "Reserved" },
+    { "id": 12, "brand": "JAECOO", "model": "J5 EV", "year": 2025, "price": 27000, "specs": { "color": "Blue", "transmission": "Automatic", "fuelType": "Electric" }, "status": "Available" }
+  ]
+}

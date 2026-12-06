@@ -1,0 +1,14 @@
+{
+  "name": "palestinian-automotive-showroom",
+  "version": "1.0.0",
+  "description": "Automotive showroom management system (TypeScript + Bootstrap 5)",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "npm run build && node server/server.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

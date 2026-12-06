@@ -1,0 +1,40 @@
+body {
+  background-color: #f5f6f8;
+}
+
+/* Dashboard numbers */
+.summary-card {
+  text-align: center;
+  padding: 10px;
+}
+.summary-card .number {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+/* Vehicle card image: same height for every card */
+.vehicle-img {
+  height: 180px;
+  object-fit: cover;
+  background-color: #dee2e6;
+}
+
+/* Pop-up windows (the <dialog> element) */
+dialog {
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0;
+  width: min(560px, 95vw);
+}
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+.dialog-body {
+  padding: 1.25rem;
+}
+.dialog-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  background-color: #dee2e6;
+}
