@@ -1,0 +1,13 @@
+{
+  "nextId": 9,
+  "candidates": [
+    { "id": 1, "fullName": "Lina Haddad", "email": "lina.haddad@example.com", "phone": "0599-111-222", "position": "Frontend Developer", "appliedDate": "2026-11-02", "status": "Interview", "notes": "Strong TypeScript skills" },
+    { "id": 2, "fullName": "Omar Nasser", "email": "omar.nasser@example.com", "phone": "0598-222-333", "position": "Backend Developer", "appliedDate": "2026-11-05", "status": "Submitted" },
+    { "id": 3, "fullName": "Sara Khalil", "email": "sara.khalil@example.com", "phone": "0597-333-444", "position": "UI/UX Designer", "appliedDate": "2026-11-08", "status": "UnderReview", "notes": "Portfolio looks good" },
+    { "id": 4, "fullName": "Ahmad Saleh", "email": "ahmad.saleh@example.com", "phone": "0599-444-555", "position": "Frontend Developer", "appliedDate": "2026-11-10", "status": "Rejected" },
+    { "id": 5, "fullName": "Rana Odeh", "email": "rana.odeh@example.com", "phone": "0596-555-666", "position": "QA Engineer", "appliedDate": "2026-11-12", "status": "Accepted" },
+    { "id": 6, "fullName": "Yousef Barakat", "email": "yousef.barakat@example.com", "phone": "0598-666-777", "position": "Backend Developer", "appliedDate": "2026-11-15", "status": "UnderReview" },
+    { "id": 7, "fullName": "Noor Mansour", "email": "noor.mansour@example.com", "phone": "0597-777-888", "position": "Frontend Developer", "appliedDate": "2026-11-18", "status": "Submitted" },
+    { "id": 8, "fullName": "Khaled Awad", "email": "khaled.awad@example.com", "phone": "0599-888-999", "position": "QA Engineer", "appliedDate": "2026-11-20", "status": "Interview" }
+  ]
+}

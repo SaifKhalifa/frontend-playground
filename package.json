@@ -1,0 +1,14 @@
+{
+  "name": "progineer-resume-tracking",
+  "version": "1.0.0",
+  "description": "Resume tracking system (TypeScript + Bootstrap 5)",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "npm run build && node server/server.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
