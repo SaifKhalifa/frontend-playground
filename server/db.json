@@ -1,0 +1,87 @@
+{
+  "nextId": 9,
+  "supplies": [
+    {
+      "id": 1,
+      "name": "Tea Bags",
+      "category": "Beverages",
+      "unit": "box",
+      "stock": {
+        "quantity": 6,
+        "minQuantity": 3
+      },
+      "note": "Black tea"
+    },
+    {
+      "id": 2,
+      "name": "Coffee",
+      "category": "Beverages",
+      "unit": "pack",
+      "stock": {
+        "quantity": 2,
+        "minQuantity": 5
+      }
+    },
+    {
+      "id": 3,
+      "name": "Sugar",
+      "category": "Food",
+      "unit": "kg",
+      "stock": {
+        "quantity": 4,
+        "minQuantity": 2
+      }
+    },
+    {
+      "id": 4,
+      "name": "Drinking Water",
+      "category": "Beverages",
+      "unit": "bottle",
+      "stock": {
+        "quantity": 10,
+        "minQuantity": 12
+      },
+      "note": "19 liter bottles"
+    },
+    {
+      "id": 5,
+      "name": "A4 Paper",
+      "category": "Stationery",
+      "unit": "pack",
+      "stock": {
+        "quantity": 20,
+        "minQuantity": 8
+      }
+    },
+    {
+      "id": 6,
+      "name": "Blue Pens",
+      "category": "Stationery",
+      "unit": "box",
+      "stock": {
+        "quantity": 1,
+        "minQuantity": 2
+      }
+    },
+    {
+      "id": 7,
+      "name": "Hand Soap",
+      "category": "Cleaning",
+      "unit": "bottle",
+      "stock": {
+        "quantity": 5,
+        "minQuantity": 3
+      }
+    },
+    {
+      "id": 8,
+      "name": "Tissues",
+      "category": "Cleaning",
+      "unit": "box",
+      "stock": {
+        "quantity": 9,
+        "minQuantity": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+body {
+  background-color: #f5f6f8;
+}
+
+.qty-btn {
+  width: 30px;
+  padding: 0;
+}
+
+.qty-number {
+  display: inline-block;
+  min-width: 36px;
+  text-align: center;
+  font-weight: 600;
+}
